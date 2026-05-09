@@ -2,6 +2,7 @@
 ![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 # 🧪 Katalon Studio — Nawa Data Web Testing
 
@@ -167,6 +168,12 @@ The project supports headless CLI execution through `console.properties`, making
 | `console.properties` | Pre-configured CLI execution parameters |
 | Gradle build | Enables `gradle katalonExecute` for pipeline-friendly execution |
 | Headless mode | Supports `Chrome (headless)` for server environments without a display |
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
